@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  webapp:
+    image: carlosmantillac/previo1-bootstrap:latest
+    container_name: previo1-bootstrap-hub
+    ports:
+      - "8082:80"

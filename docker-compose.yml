@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  webapp:
+    build: .
+    container_name: previo1-bootstrap-local
+    ports:
+      - "8082:80"
